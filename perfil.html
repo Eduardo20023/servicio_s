@@ -1,0 +1,127 @@
+<head><link rel="stylesheet" href="css/perfil.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"></head>
+<link rel="stylesheet" href="./aos/aos.css">
+<link rel="stylesheet" href="./css/wa.css">
+<section class="profile-dashboard">
+    <div class="profile-header">
+      <nav>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="perfil.html">Profile</a></li>
+            
+        </ul>
+        <input type="text" class="search-box" placeholder="search">
+    </nav>
+        <h1>¡Tu Perfil, Tu control!</h1>
+        <p>Hola, Nombre del Usuario 👋<br>
+        Este es tu centro de mando. Aquí gestionas tu progreso, tus metas y tu futuro.</p>
+    </div>
+    
+<body>
+<div class="whatsapp_chat_support wcs_fixed_right" id="button-w">
+      <div class="wcs_button_label">
+              Contáctanos
+          </div>  
+      <div class="wcs_button wcs_button_circle">
+          <span class="bi bi-whatsapp"></span>
+      </div>  
+      <div class="wcs_popup">
+          <div class="wcs_popup_close">
+              <span class="bi bi-x"></span>
+          </div>
+          <div class="wcs_popup_header">
+              <span class="bi bi-whatsapp"></span>
+              <strong>Servicio al cliente</strong>
+              
+              <div class="wcs_popup_header_description">¡Hola! Contactanos si necesitas ayuda📞🙂</div>
+          </div>  
+          <div class="wcs_popup_input" 
+              data-number="5610968560"
+              data-availability='{ "monday":"07;00-23:59", "tuesday":"07;00-23:59", "wednesday":"07;00-23:59", "thursday":"07;00-23:59", "friday":"07;00-23:59", "saturday":"07;00-23:59", "sunday":"07;00-23:59"}'>
+              <input type="text" placeholder="Escribir pregunta!" />
+              <i class="bi bi-play-fill">No estoy disponible</i>
+          </div>
+          <div class="wcs_popup_avatar">
+              <img src="./img/logoemprendimiento.jpeg" alt="Logo Alter Stand">
+          </div>
+      </div>
+    </div>
+    <div class="dashboard-grid">
+  
+        <aside class="profile-sidebar">
+          <svg xmlns="http://www.w3.org/2000/svg" width="150" height="200" fill="currentColor" class="bi bi-person-fill" viewBox="0 0 16 16">
+  <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg>
+            <div class="avatar"></div>
+            <p class="level">Profesional de crecimiento<br><strong>Nivel 2</strong></p>
+            
+            <ul class="menu">
+                <li>🏠 Mis finanzas</li>
+                <li>💰 Mis ahorros</li>
+                <li>📈 Mi progreso</li>
+                <li>📚 Mis recursos</li>
+                <li>⚙️ Configuración</li>
+            </ul>
+        </aside>
+
+        <!-- Main content -->
+        <div class="dashboard-content">
+
+            <div class="card big">
+                <h3>Tu Ahorro Post-U</h3>
+                <p>Balance actual</p>
+                <strong class="money">$3,450 Pesos</strong>
+                <button class="btn-primary">Leer más</button>
+            </div>
+
+            <div class="card">
+                <h3>Tareas Pendientes</h3> <svg xmlns="http://www.w3.org/2000/svg" width="250" height="30 " fill="currentColor" class="bi bi-stopwatch-fill" viewBox="0 0 16 16">
+  <path d="M6.5 0a.5.5 0 0 0 0 1H7v1.07A7.001 7.001 0 0 0 8 16a7 7 0 0 0 5.29-11.584l.013-.012.354-.354.353.354a.5.5 0 1 0 .707-.707l-1.414-1.415a.5.5 0 1 0-.707.707l.354.354-.354.354-.012.012A6.97 6.97 0 0 0 9 2.071V1h.5a.5.5 0 0 0 0-1zm2 5.6V9a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1 0-1h3V5.6a.5.5 0 1 1 1 0"/>
+</svg>        
+                <ul class="tasks">
+                    <li>✔ Revisar presupuesto</li>
+                    <li>✔ Actualizar CV</li>
+                    <li>✔ Postulación pendiente</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Tips del Día</h3>
+
+                <p><strong>Inversión básica</strong></p>
+                <p>Descubre el poder del interés compuesto.</p>
+                <button class="btn-primary">Enviar mensaje</button>
+            </div>
+
+            <div class="card">
+                <h3>Próximo Objetivo</h3>
+                <p>50% completado</p> 
+            <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width: 50%"></div>
+</div>
+            </div>
+
+            <div class="card">
+                <h3>Opciones de empleo</h3>
+                <p>80% completado</p>
+                <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width: 80%"></div>
+</div>
+        </div>
+    </div>
+</section>
+ <script src="./js/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+  <script src="./js/ss.js"></script>
+  <script src="./aos/aos.js"></script>
+  <script src="./js/script.js"></script>
+  <script src="./js/wa.js"></script>
+  <script>
+    $('#button-w').whatsappChatSupport({
+      defaultMsg : '',
+    });
+  </script> 
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js" integrity="sha384-oBqDVmMz4fnFO9gybJo6dLhUYZGrA0B7CrAs8tY6IW1Wl0R5eWw52UsH6mGDAv5" crossorigin="anonymous"></script>
+</body> 
